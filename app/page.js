@@ -1,66 +1,50 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.js file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+    <div className="page-shell">
+      <div className="home-hero">
+        <h1>Companion</h1>
+        <p>
+          A study companion for missionaries — built to sit beside your scriptures, not replace them.
+          Chapter cheat sheets, teaching helps, talk outlines, and more, all in one consistent place.
+        </p>
+      </div>
+
+      <div className="link-grid">
+        <Link className="link-card" href="/study/1-nephi">
+          <div className="k">Study Sheet</div>
+          <div className="t">1 Nephi</div>
+        </Link>
+        <Link className="link-card" href="/study/words-of-mormon">
+          <div className="k">Study Sheet</div>
+          <div className="t">Words of Mormon</div>
+        </Link>
+        <Link className="link-card" href="/study/4-nephi">
+          <div className="k">Study Sheet</div>
+          <div className="t">4 Nephi</div>
+        </Link>
+        <Link className="link-card" href="/study/dc">
+          <div className="k">Study Sheet</div>
+          <div className="t">Doctrine &amp; Covenants</div>
+        </Link>
+        <Link className="link-card" href="/talks">
+          <div className="k">Resource</div>
+          <div className="t">I Need a Talk</div>
+        </Link>
+        <Link className="link-card" href="/sacrament">
+          <div className="k">Resource</div>
+          <div className="t">Sacrament Prayers</div>
+        </Link>
+        <Link className="link-card" href="/prophets">
+          <div className="k">Resource</div>
+          <div className="t">Prophets</div>
+        </Link>
+        <Link className="link-card" href="/jokes">
+          <div className="k">Resource</div>
+          <div className="t">Jokes</div>
+        </Link>
+      </div>
     </div>
   );
 }
